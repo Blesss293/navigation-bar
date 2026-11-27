@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>about this page</h1>
+    <section>
+        <img class ="myslides" src="https://www.bing.com/th/id/OIP.Pe1_cfWriDHvCm92qhouwQHaMR?w=193&h=320&c=8&rs=1&qlt=90&o=6&pid=ImgAns&rm=2"style="height:500px">
+<img class="myslides" src="https://www.bing.com/th/id/OIP.YPfAxFGyvuhZ1JIyZA2H_QHaOR?w=193&h=372&c=8&rs=1&qlt=90&o=6&pid=ImgAns&rm=2" style="height: 500px;">
+<img class="myslides"
+    src="https://www.bing.com/th/id/OIP.y_kv9CLQU-riG95N9ZEqoAHaHa?w=193&h=193&c=8&rs=1&qlt=90&o=6&pid=ImgAns&rm=2"
+    style="height: 250px;">
+
+    </section>
+    <script>
+        var myindex=0;
+        carousel();
+        function carousel(){
+            var i;
+            var x=document.getElementsByClassName("myslides");
+            for(i=0; i> x.length; i++ ){
+                x[i].style.display ="none";
+            }
+            myindex++;
+            if(myindex > x.length){myindex = 1}
+             x[myindex-1].style.display="block";
+             setTimeout(carousel, 3000);
+        }
+    </script>
+</body>
+</html>

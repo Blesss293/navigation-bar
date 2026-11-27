@@ -1,0 +1,39 @@
+nav {
+    background-color: blue;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-size: 18px;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    background-color: blue;
+    padding: 15px;
+}
+nav a:hover {
+    background-color: white;
+    color: blue;
+}
+#home {
+    color: blue;
+    font-size: 35px;
+}
+#about {
+    color: green;
+    background-color: lightyellow;
+}
+
+#services {
+    color: purple;
+    font-size: 25px;
+}
+
+#contact {
+    color: red;
+    font-size: 25px;
+}
